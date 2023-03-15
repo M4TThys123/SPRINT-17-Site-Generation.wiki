@@ -20,7 +20,7 @@ Kreeg deze error, daarom heb ik de install geforced
 npm i -D @sveltejs/adapter-static@next --force
 ```
 <img width="842" alt="Screenshot 2023-03-15 at 13 43 29" src="https://user-images.githubusercontent.com/70703948/225312269-c102788c-c796-49c8-8e13-b8400272a112.png">
-[Link](https://github.com/M4TThys123/SPRINT-17-Site-Generation/commit/5e94c63170e4bca9d4fd3cc398082917e0ef8e40)
+![Link](https://github.com/M4TThys123/SPRINT-17-Site-Generation/commit/5e94c63170e4bca9d4fd3cc398082917e0ef8e40)
 
 ## Set up `svelte.config.js` 
 Na het installeren moet je nog `svelte.config.js` aanpassen
@@ -46,3 +46,19 @@ const config = {
 export default config;
 
 ```
+<img width="847" alt="Screenshot 2023-03-15 at 13 45 19" src="https://user-images.githubusercontent.com/70703948/225312734-75feb66d-b2ac-479b-a229-94f5213ae0e3.png">
+
+## Set up `+layout.js`
+- [x] Maak een `+layout.js` ->`src/routes/+layout.js`
+- [x] Defineer wat parameters in `+layout.js`
+
+
+`+layout.js`
+
+```js
+export const prerender = true;
+export const ssr = true;
+export const trailingSlash = 'ignore';
+```
+<img width="847" alt="Screenshot 2023-03-15 at 13 46 21" src="https://user-images.githubusercontent.com/70703948/225313028-78948d6a-e2b9-4af5-a70e-f0765fec6250.png">
+
