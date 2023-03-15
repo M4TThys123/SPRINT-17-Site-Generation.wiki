@@ -19,7 +19,30 @@ Kreeg deze error, daarom heb ik de install geforced
 ```bash
 npm i -D @sveltejs/adapter-static@next --force
 ```
+<img width="842" alt="Screenshot 2023-03-15 at 13 43 29" src="https://user-images.githubusercontent.com/70703948/225312269-c102788c-c796-49c8-8e13-b8400272a112.png">
+[Link](https://github.com/M4TThys123/SPRINT-17-Site-Generation/commit/5e94c63170e4bca9d4fd3cc398082917e0ef8e40)
 
-[M4TThys123](https://github.com/M4TThys123) added a commit that referenced this issue [on Jan 26](https://github.com/M4TThys123/SPRINT-17-Site-Generation/issues/1#ref-commit-5e94c63)
-@M4TThys123
-[⬆️](https://github.com/M4TThys123/SPRINT-17-Site-Generation/commit/5e94c63170e4bca9d4fd3cc398082917e0ef8e40) [Install dependency](https://github.com/M4TThys123/SPRINT-17-Site-Generation/commit/5e94c63170e4bca9d4fd3cc398082917e0ef8e40) [@sveltejs/adapter-static@next](https://github.com/M4TThys123/SPRINT-17-Site-Generation/commit/5e94c63170e4bca9d4fd3cc398082917e0ef8e40) https://github.com/M4TThys123/SPRINT-17-Site-Generation/issues/1
+## Set up `svelte.config.js` 
+Na het installeren moet je nog `svelte.config.js` aanpassen
+- [x] Vervang `sveltejs/adapter-auto` met `sveltejs/adapter-static`
+- [x] Configureer de adapter met `pages`, `assets`, `fallback`.
+- [ ] Voeg de `prerender` section toe.
+
+`svelte.config.js`
+```js
+import adapter from '@sveltejs/adapter-static';
+
+/** @type {import('@sveltejs/kit').Config} */
+const config = {
+	kit: {
+		adapter: adapter({
+			pages: 'build',
+			assets: 'build',
+			fallback: null
+		})
+	}
+};
+
+export default config;
+
+```
